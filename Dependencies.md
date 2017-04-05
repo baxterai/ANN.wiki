@@ -132,13 +132,13 @@ Freeglut may be downloaded via;
 OpenANN Compilation
 =================================
 
-Compile ANN.exe
+Compile OpenANN.exe
 
 	(Linux Only)
 	open SHAREDglobalDefs.h,
 		ensure #define LINUX is added
 		ensure only #define COMPILE_ANN / COMPILE_ANN_WITH_RT is uncommented
-	copy makefile.ANN/makefile.ANNwithRT makefile
+	copy makefile.OpenANN/makefile.OpenANNwithRT makefile
 	./clear.bat (rm *.o)
 	make
 
