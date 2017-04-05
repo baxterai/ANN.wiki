@@ -48,19 +48,6 @@ Documentation
 Source documentation has been automatically generated using OpenCS (Code Structure Viewer), and is also available in HTML/SVG form (http://openann.sourceforge.net/documentation)
 
 * [ANNSoftwareDocumentation-27July2015aDRAFT.pdf](https://sourceforge.net/projects/openann/files/documentation/ANNSoftwareDocumentation-27July2015aDRAFT.pdf) - ANN Software Documentation DRAFT (27 July 2015)
-* [OpenANNsourceAutoDocumentationBasicList-03October2016-html.zip](https://sourceforge.net/projects/openann/files/documentation/OpenANNsourceAutoDocumentationBasicList-03October2016-html.zip) - OpenANN documentation - Basic Function Content (03 October 2016)
-* [OpenANNsourceAutoDocumentationDetailedList-03October2016-html.zip](https://sourceforge.net/projects/openann/files/documentation/OpenANNsourceAutoDocumentationDetailedList-03October2016-html.zip) - OpenANN documentation - Detailed Function Content (03 October 2016)
-* [OpenANNsourceAutoDocumentationBasicClassList-03October2016-html.zip](https://sourceforge.net/projects/openann/files/documentation/OpenANNsourceAutoDocumentationBasicClassList-03October2016-html.zip) - OpenANN documentation - Basic Class Content (03 October 2016)
-* [README.txt](https://sourceforge.net/projects/openann/files/documentation/README.txt) - Copyright information
-
-Code Structure
----------
-
-* [OpenANN-03October2016-codeStructure.svg.zip](https://sourceforge.net/projects/openann/files/codeStructure/OpenANN-03October2016-codeStructure.svg.zip.zip) - OpenANN Code Structure (03 October 2016)
-* [OpenANN-03October2016-codeStructure.pdf](https://sourceforge.net/projects/openann/files/codeStructure/OpenANN-03October2016-codeStructure.pdf) - OpenANN Code Structure (03 October 2016)
-* [OpenANN-03October2016-codeStructure-withFunctions.svg.zip](https://sourceforge.net/projects/openann/files/codeStructure/OpenANN-03October2016-codeStructure-withFunctions.svg.zip) - OpenANN Code Structure - with Functions (03 October 2016)
-* [OpenANN-03October2016-codeStructure-withFunctions.pdf](https://sourceforge.net/projects/openann/files/codeStructure/OpenANN-03October2016-codeStructure-withFunctions.pdf) - OpenANN Code Structure - with Functions (03 October 2016)
-* [README.txt](https://sourceforge.net/projects/openann/files/codeStructure/README.txt) - Copyright information
 
 
 Examples
