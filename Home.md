@@ -1,7 +1,7 @@
 OpenANN
 ==========
 
-OpenANN is a basic Artificial Neural Network (it also includes OpenRT, a basic Raytracer).
+OpenANN is a basic Artificial Neural Network.
 
 Welcome to the OpenANN wiki.
 
