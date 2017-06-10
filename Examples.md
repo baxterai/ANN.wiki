@@ -2,8 +2,9 @@ OpenANN Usage Instructions
 =================================
 
 * Install all necessary [[Dependencies]] for OpenANN
-* Download and extract the OpenANN binary for your platform (Linux / Windows) (or alternatively, download the OpenANN source and compile your own executable)
-* Place all ASCII files from the OpenANN "visualisation dependencies" folder (including the OpenANN rules.xml file if existent) in your working folder (e.g. folder containing OpenANN.exe)
+* Download the OpenANN source and compile your own executable
+* Place all the input files (including the ANNrules.xml file) in your input folder (e.g. folder containing OpenANN.exe)
+* Place all ASCII files from the OpenANN "visualisation dependencies" folder in your output folder (e.g. folder containing OpenANN.exe)
 * Execute the program based upon the command line requirements
 
 OpenANN Usage Example(s)
@@ -65,19 +66,21 @@ OpenANN Formal Usage
 	-ixml [string]    : neural network definition .xml input filename (def: neuralNet.xml)
 
 	-oxml [string]    : neural network definition .xml output filename (def: neuralNet.xml)
-	-oldr [string]    : neural network display .ldr output filename (def: neuralNetWithoutSprites.ldr)
-	-oldr2 [string]   : neural network display .ldr output filename with sprites (def: neuralNetWithSprites.ldr)
+	-oldr [string]    : neural network display .ldr output filename (def: neuralNet.ldr)
 	-osvg [string]    : neural network display .svg output filename (def: neuralNet.svg)
 	-oppm [string]    : neural network display .ppm opengl output filename (def: neuralNet.ppm)
 	-oppm2 [string]   : neural network display .ppm raytraced output filename (def: neuralNetRaytraced.ppm)
 	-oall [string]    : neural network display .xml/.svg/.ldr/.ppm default generic output filename (def: neuralNet)
+	#ifdef ANN_DISPLAY_DISABLE_SPRITES
+	-sprites [int]    : neural network display output sprites (1: yes, 0: no) (def: 1)
+	#endif	
 	-notshow          : do not display output in opengl
 	-width [int]      : raster graphics width in pixels (def: 640)
 	-height [int]     : raster graphics height in pixels (def: 480)
 
-	-inputfolder [string]   : working directory name for input files (def: same as exe)
+	-inputfolder [string]   : input directory name for input files (def: same as exe)
 	-exefolder [string]     : exe directory name for executables; OpenANN.exe (def: same as exe)
-	-outputfolder [string]  : temp directory name for temporary and output files (def: same as exe)
+	-outputfolder [string]  : output directory name for temporary and output files (def: same as exe)
 
 	-ui               : loads text user interface upon execution (def: no)
 	-version          : print version
