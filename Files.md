@@ -18,7 +18,7 @@ OpenANN requires a number of dependencies, and their installation instructions a
 
 * [OpenANNvisualisationDependencies.zip](https://sourceforge.net/projects/openann/files/dependencies/OpenANNvisualisationDependencies.zip) - OpenANN visualisation dependencies
 
-Visualisation dependency files should be placed in the OpenANN temp folder, and referenced via the parameter -tempfolder (def: same as OpenANN exe folder). For example, "/home/systemusername/source/temp").
+Visualisation dependency files should be placed in the OpenANN output folder, and referenced via the parameter -outputfolder (def: same as OpenANN exe folder). For example, "/home/systemusername/source/temp").
 
 
 Source
