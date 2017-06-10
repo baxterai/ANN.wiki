@@ -3,7 +3,10 @@ Dependencies Introduction
 
 The source for OpenANN is written in ISO C++, some of which may require ISO/IEC 14882:2011 (C++11).
 
-OpenANN requires the following software to be pre-installed (for OpenGL rendering);
+OpenANN requires the following software listed below to be pre-installed (for OpenGL rendering).
+
+For the installation of optional dependencies please see the [[Files]] wiki page.
+
 
 OpenANN Execution Dependencies Installation
 =================================
