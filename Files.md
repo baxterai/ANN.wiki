@@ -28,19 +28,13 @@ Source includes Linux makefiles, but for Windows compilation, see 'Microsoft Vis
 * [https://github.com/baxterai/OpenANN](https://github.com/baxterai/OpenANN)
 * [LICENSE.txt](https://github.com/baxterai/openANN/tree/master/ANN/LICENSE.txt) - GNU Affero General Public License (version 3)
 
-Binaries
----------
-Linux use may require recompilation for internal dependencies. Windows binary may require [Microsoft Visual C++ 2010 Redistributable Package (x86)](http://www.microsoft.com/en-au/download/details.aspx?id=5555). Binaries require [ANNrules.xml](https://sourceforge.net/projects/openann/files/release-30July2012/OpenANN-03October2016a-source.zip) from the corresponding source release to be placed in the working folder (e.g. folder containing OpenANN.exe).
-
-* [OpenANN-03October2016a-binary-linux-x86_64.zip](https://sourceforge.net/projects/openann/files/release-30July2012/OpenANN-03October2016a-binary-linux-x86_64.zip) - OpenANN Linux binary - x86_64 (03 October 2016)
-* [OpenANN-03October2016a-binary-windows-32bit.zip](https://sourceforge.net/projects/openann/files/release-30July2012/OpenANN-03October2016a-binary-windows-32bit.zip) - OpenANN Windows binary - 32bit (03 October 2016)
 
 Microsoft Visual C++ Project Files
 ---------
-Project files do not include source (which should be downloaded separately and extracted side by side with the project).
+Project files do not include source (which should be downloaded separately and extracted side by side with the project). Binaries require ANNrules.xml from the corresponding source release to be placed in the input folder (e.g. folder containing OpenANN.exe).
 
-* [OpenANN-03October2016-VC++2010Project.zip](https://sourceforge.net/projects/openann/files/release-30July2012/OpenANN-03October2016-VC++2010Project.zip) - OpenANN VC++ 2010 Project (03 October 2016)
-* [OpenANNwithRT-03October2016-VC++2010Project.zip](https://sourceforge.net/projects/openann/files/release-30July2012/OpenANNwithRT-03October2016-VC++2010Project.zip) - OpenANNwithRT VC++ 2010 Project (03 October 2016)
+* [OpenANN-19May2017-VC++2010Project.zip](https://sourceforge.net/projects/openann/files/IDE/OpenANN-19May2017-VC++2010Project.zip) - OpenANN VC++ 2010 Project (19 May 2017)
+* [OpenANNwithRT-19May2017-VC++2010Project.zip](https://sourceforge.net/projects/openann/files/IDE/OpenANNwithRT-19May2017-VC++2010Project.zip) - OpenANNwithRT VC++ 2010 Project (19 May 2017)
 
 
 Documentation
