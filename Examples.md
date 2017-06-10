@@ -4,7 +4,7 @@ OpenANN Usage Instructions
 * Install all necessary [[Dependencies]] for OpenANN
 * Download the OpenANN source and compile your own executable
 * Place all the input files (including the ANNrules.xml file) in your input folder (e.g. folder containing OpenANN.exe)
-* Place all ASCII files from the OpenANN "visualisation dependencies" folder in your output folder (e.g. folder containing OpenANN.exe)
+* Place all files from the OpenANN "visualisation dependencies" folder in your output folder (e.g. folder containing OpenANN.exe)
 * Execute the program based upon the command line requirements
 
 OpenANN Usage Example(s)
