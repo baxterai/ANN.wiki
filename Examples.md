@@ -1,4 +1,4 @@
-OpenANN Usage Instructions
+Usage Instructions
 =================================
 
 * Install all necessary [[Dependencies]] for OpenANN
@@ -7,7 +7,7 @@ OpenANN Usage Instructions
 * Place all files from the OpenANN "visualisation dependencies" folder in your output folder (e.g. folder containing OpenANN.exe)
 * Execute the program based upon the command line requirements
 
-OpenANN Usage Example(s)
+Usage Example(s)
 =================================
 
 The OpenANN "examples" archive contains prominent examples of OpenANN usage (along with respective input files);
@@ -34,7 +34,7 @@ e.g.
 	./OpenANNwithRT.exe -ui
 
 
-OpenANN Formal Usage 
+Formal Usage 
 =================================
 
 	Usage:  OpenANN.exe [options]
