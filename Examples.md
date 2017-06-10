@@ -75,9 +75,9 @@ OpenANN Formal Usage
 	-width [int]      : raster graphics width in pixels (def: 640)
 	-height [int]     : raster graphics height in pixels (def: 480)
 
-	-workingfolder [string] : working directory name for input files (def: same as exe)
+	-inputfolder [string]   : working directory name for input files (def: same as exe)
 	-exefolder [string]     : exe directory name for executables; OpenANN.exe (def: same as exe)
-	-tempfolder [string]    : temp directory name for temporary and output files (def: same as exe)
+	-outputfolder [string]  : temp directory name for temporary and output files (def: same as exe)
 
 	-ui               : loads text user interface upon execution (def: no)
 	-version          : print version
