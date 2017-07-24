@@ -16,22 +16,22 @@ The OpenANN "examples" archive contains prominent examples of OpenANN usage (alo
 
 e.g.
 
-	./OpenANNwithRT.exe -idata new-thyroid.data -oxml neuralNet.xml -oldr neuralNetWithoutSprites.ldr -oldr2 neuralNetWithSprites.ldr -oppm neuralNet.ppm
-	./OpenANNwithRT.exe -idata new-thyroid.data -oall neuralNet
-	./OpenANNwithRT.exe -ixml neuralNet.xml -oall neuralNet
-	./OpenANNwithRT.exe -idata new-thyroid.data -layers 5 -ineurons 5 -oneurons 3 -divtype 2 -oall neuralNet
-	./OpenANNwithRT.exe -layers 5 -ineurons 10 oneurons 5 -oall neuralNet -notshow
-	./OpenANNwithRT.exe -layers 5 -ineurons 10 oneurons 5 -oall neuralNet
-	./OpenANNwithRT.exe -layers 5 -ineurons 10 -oneurons 5 -divtype 1 -oall neuralNet
-	./OpenANNwithRT.exe -layers 5 -ineurons 10 -oneurons 5 -divtype 2 -oall neuralNet
-	./OpenANNwithRT.exe -layers 5 -ineurons 10 -oneurons 5 -divtype 3 -oall neuralNet
-	./OpenANNwithRT.exe -layers 5 -ineurons 10 -oneurons 5 -divtype 4 -oall neuralNet
-	./OpenANNwithRT.exe -layers 5 -ineurons 16 -oneurons 4 -divtype 6 -oall neuralNet
-	./OpenANNwithRT.exe -layers 5 -ineurons 5 -oneurons 3 -divtype 1 -usesubnets -numsubnets 2 -oall neuralNet
-	./OpenANNwithRT.exe -layers 5 -ineurons 5 -oneurons 3 -divtype 1 -usesubnets -numsubnets 3 -oall neuralNet
-	./OpenANNwithRT.exe -layers 5 -ineurons 8 -oneurons 4 -divtype 1 -usesubnets -numsubnets 2 -oall neuralNet
-	./OpenANNwithRT.exe -layers 4 -ineurons 8 oneurons 4 -oall neuralNet
-	./OpenANNwithRT.exe -ui
+	./OpenANN.exe -idata new-thyroid.data -oxml neuralNet.xml -oldr neuralNetWithoutSprites.ldr -oldr2 neuralNetWithSprites.ldr -oppm neuralNet.ppm
+	./OpenANN.exe -idata new-thyroid.data -oall neuralNet
+	./OpenANN.exe -ixml neuralNet.xml -oall neuralNet
+	./OpenANN.exe -idata new-thyroid.data -layers 5 -ineurons 5 -oneurons 3 -divtype 2 -oall neuralNet
+	./OpenANN.exe -layers 5 -ineurons 10 oneurons 5 -oall neuralNet -show
+	./OpenANN.exe -layers 5 -ineurons 10 oneurons 5 -oall neuralNet
+	./OpenANN.exe -layers 5 -ineurons 10 -oneurons 5 -divtype 1 -oall neuralNet
+	./OpenANN.exe -layers 5 -ineurons 10 -oneurons 5 -divtype 2 -oall neuralNet
+	./OpenANN.exe -layers 5 -ineurons 10 -oneurons 5 -divtype 3 -oall neuralNet
+	./OpenANN.exe -layers 5 -ineurons 10 -oneurons 5 -divtype 4 -oall neuralNet
+	./OpenANN.exe -layers 5 -ineurons 16 -oneurons 4 -divtype 6 -oall neuralNet
+	./OpenANN.exe -layers 5 -ineurons 5 -oneurons 3 -divtype 1 -usesubnets -numsubnets 2 -oall neuralNet
+	./OpenANN.exe -layers 5 -ineurons 5 -oneurons 3 -divtype 1 -usesubnets -numsubnets 3 -oall neuralNet
+	./OpenANN.exe -layers 5 -ineurons 8 -oneurons 4 -divtype 1 -usesubnets -numsubnets 2 -oall neuralNet
+	./OpenANN.exe -layers 4 -ineurons 8 oneurons 4 -oall neuralNet
+	./OpenANN.exe -ui
 
 
 Formal Usage 
@@ -74,7 +74,7 @@ Formal Usage
 	#ifdef ANN_DISPLAY_DISABLE_SPRITES
 	-sprites [int]    : neural network display output sprites (1: yes, 0: no) (def: 1)
 	#endif	
-	-notshow          : do not display output in opengl
+	-show             : display output in opengl
 	-width [int]      : raster graphics width in pixels (def: 640)
 	-height [int]     : raster graphics height in pixels (def: 480)
 
